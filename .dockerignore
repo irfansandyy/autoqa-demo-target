@@ -1,0 +1,14 @@
+.git
+.agents
+.aws
+.codex
+.env
+.env.*
+vendor
+node_modules
+database/*.sqlite*
+bootstrap/cache/*.php
+public/hot
+storage
+tests
+phpunit.xml
