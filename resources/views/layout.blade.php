@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Registration demo</title>
     @vite('resources/css/app.css')
+    @stack('head')
 </head>
 <body>
-<main>
+<main class="@yield('main-class')">
     @if ($errors->any())
         <div role="alert"><ul>@foreach ($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul></div>
     @endif

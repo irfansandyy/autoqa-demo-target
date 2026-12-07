@@ -16,6 +16,7 @@ if [ ! -e "$DB_DATABASE" ]; then
     install -o www-data -g www-data -m 0640 /dev/null "$DB_DATABASE"
 fi
 
-runuser -u www-data -- php artisan migrate --force --no-interaction
+runuser -u www-data -- php artisan migrate --seed --force --no-interaction
+runuser -u www-data -- php artisan view:clear --no-interaction
 
 exec "$@"

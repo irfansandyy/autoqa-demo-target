@@ -1,0 +1,118 @@
+main.dashboard {
+    max-width: 1024px;
+    margin: 20px auto;
+    padding: 14px;
+    border-radius: 0;
+    background: #fffdf2;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px 11px;
+    color: white;
+    background: #5527a2;
+}
+
+.dashboard-header h1,
+.dashboard-header p {
+    margin: 0;
+}
+
+.dashboard-header button {
+    margin: 0;
+    color: #27213b;
+    background: #fce370;
+}
+
+.queue-layout {
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    gap: 7px;
+    margin-top: 18px;
+}
+
+.queue-progress {
+    align-self: start;
+    margin-top: 22px;
+    padding: 8px;
+    border: 3px dotted #b85d00;
+    background: #ffed91;
+}
+
+.queue-progress h2 {
+    margin: 0;
+    font: bold 21px Georgia, serif;
+}
+
+.queue-progress p {
+    color: #9c894a;
+    font-size: 12px;
+}
+
+.queue-panel {
+    padding: 5px 9px 16px;
+    border: 1px solid #8f78af;
+    background: #f4eaff;
+}
+
+.queue-panel h2 {
+    margin: 0 0 4px;
+}
+
+.queue-toolbar {
+    display: flex;
+    align-items: end;
+    gap: 3px;
+    margin-bottom: 6px;
+}
+
+.queue-toolbar label {
+    display: grid;
+    font-size: 11px;
+}
+
+.queue-toolbar input,
+.queue-toolbar select,
+.queue-toolbar button,
+.queue-table button {
+    min-height: 24px;
+    margin: 0;
+    padding: 2px 5px;
+    font: 12px system-ui, sans-serif;
+}
+
+.queue-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.queue-table :is(th, td) {
+    padding: 5px 7px;
+    border: 1px solid #c9b1dc;
+    text-align: left;
+}
+
+.queue-table thead {
+    background: #e0c7f5;
+}
+
+.queue-table td:last-child {
+    white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+    main.dashboard {
+        margin: 8px;
+    }
+
+    /* QA fixture: the dashboard columns retain desktop widths on small screens. */
+    .queue-layout {
+        grid-template-columns: 210px 690px;
+        width: max-content;
+    }
+}
