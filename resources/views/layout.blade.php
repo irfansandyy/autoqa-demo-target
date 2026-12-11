@@ -4,7 +4,11 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Registration demo</title>
-    @vite('resources/css/app.css')
+    @if (file_exists(public_path('build/manifest.json')))
+        @vite('resources/css/app.css')
+    @else
+        <link rel="stylesheet" href="{{ asset('build/assets/app.css') }}">
+    @endif
     @stack('head')
 </head>
 <body>
